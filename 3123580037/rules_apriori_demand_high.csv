@@ -1,0 +1,4 @@
+rule_str,support,confidence,lift
+"Evening, Temp_High, Weather_Clear → Demand_High",0.05126877265665458,0.8189338235294118,3.6577360367817136
+"Evening, Temp_High → Demand_High",0.06283445537717935,0.7947598253275109,3.5497638150518664
+"Evening, Hum_Low, Weather_Clear → Demand_High",0.07244375395592381,0.603258265452803,2.6944295541774004

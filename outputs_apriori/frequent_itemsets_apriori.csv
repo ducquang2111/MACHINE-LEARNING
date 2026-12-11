@@ -1,0 +1,430 @@
+﻿itemsets_str,support,length
+Weather_Clear,0.656712123827608,1
+Wind_Low,0.40048334196443985,1
+Hour_Night,0.3717129869382588,1
+Temp_Medium,0.3715403648081017,1
+Hum_Low,0.3454168824443294,1
+Demand_High,0.33972035214914553,1
+Temp_Low,0.33448414753438055,1
+Hum_High,0.33131940848150065,1
+Demand_Low,0.33074400138097704,1
+Demand_Medium,0.32953564646987743,1
+Hum_Medium,0.32326370907416996,1
+Wind_High,0.3195811036308188,1
+Temp_High,0.2939754876575177,1
+"Hum_Low, Weather_Clear",0.29000517866390474,2
+Wind_Medium,0.2799355544047413,1
+"Weather_Clear, Wind_Low",0.263191207779504,2
+Weather_Mist,0.26146498647793315,1
+"Demand_Low, Hour_Night",0.25899073594568156,2
+Season_Fall,0.25870303239541975,1
+Season_Summer,0.25369699062086426,1
+"Hour_Night, Weather_Clear",0.25007192588756544,2
+"Demand_High, Weather_Clear",0.24644686115426664,2
+Season_Spring,0.2440876920421198,1
+Season_Winter,0.24351228494159619,1
+"Temp_Medium, Weather_Clear",0.22717072328672536,2
+"Hum_Medium, Weather_Clear",0.2225674664825364,2
+"Temp_High, Weather_Clear",0.22135911157143678,2
+"Weather_Clear, Wind_High",0.21295816790379193,2
+Hour_Evening,0.2096783474308073,1
+Hour_Afternoon,0.20956326601070258,1
+Hour_Morning,0.2090453996202313,1
+"Season_Fall, Temp_High",0.20870015535991715,2
+"Demand_Medium, Weather_Clear",0.20870015535991715,2
+"Temp_Low, Weather_Clear",0.20818228896944588,2
+"Demand_Low, Weather_Clear",0.20156510731342425,2
+"Season_Spring, Temp_Low",0.19017204672305657,2
+"Season_Fall, Weather_Clear",0.1887335289717475,2
+"Hour_Night, Wind_Low",0.18764025548075264,2
+"Weather_Clear, Wind_Medium",0.1805627481443121,2
+"Hum_High, Wind_Low",0.177685712641694,2
+"Hour_Night, Hum_High",0.16945739110420624,2
+"Demand_Low, Hour_Night, Weather_Clear",0.16732838483226883,3
+"Demand_Low, Hum_High",0.16704068128200703,2
+"Demand_High, Hum_Low",0.16681051844179756,2
+"Hum_Low, Wind_High",0.1660049485010645,2
+"Demand_Low, Temp_Low",0.16491167501006962,2
+"Season_Summer, Weather_Clear",0.1645088900397031,2
+"Demand_High, Temp_High",0.16197709879739916,2
+"Demand_Low, Wind_Low",0.16007825536567122,2
+"Season_Fall, Temp_High, Weather_Clear",0.157661545543472,3
+"Hum_High, Temp_Medium",0.15346107370964956,2
+"Season_Spring, Weather_Clear",0.15334599228954485,2
+"Temp_Medium, Wind_Low",0.15179239311813109,2
+"Season_Winter, Weather_Clear",0.15012371252661258,2
+"Hour_Night, Temp_Medium",0.14822486909488464,2
+"Demand_High, Hour_Evening",0.1470740548938374,2
+"Hour_Evening, Weather_Clear",0.14649864779331376,2
+"Hum_High, Weather_Clear",0.14413947868116692,2
+"Demand_High, Hum_Low, Weather_Clear",0.14362161229069567,3
+"Season_Summer, Temp_Medium",0.14287358306001496,2
+"Hum_Low, Weather_Clear, Wind_High",0.14074457678807756,3
+"Hour_Night, Temp_Low",0.14005408826744922,2
+"Hum_Medium, Wind_Low",0.13746475631509292,2
+"Temp_Low, Wind_Low",0.13476034294263192,2
+"Hour_Afternoon, Weather_Clear",0.13303412164106104,2
+"Hour_Night, Hum_Medium",0.13274641809079923,2
+"Hour_Night, Weather_Clear, Wind_Low",0.13245871454053743,3
+"Demand_Low, Hour_Night, Wind_Low",0.1323436331204327,3
+"Demand_High, Temp_Medium",0.13027216755854767,2
+"Demand_Low, Hour_Night, Hum_High",0.12923643477760516,3
+"Hum_Low, Temp_Low",0.12889119051729098,2
+"Season_Winter, Temp_Medium",0.12728005063582484,2
+"Hour_Morning, Weather_Clear",0.12710742850566775,2
+"Demand_High, Temp_High, Weather_Clear",0.125553829334254,3
+"Demand_Medium, Wind_Low",0.12451809655331147,2
+"Hour_Afternoon, Hum_Low",0.12428793371310203,2
+"Demand_Medium, Temp_Medium",0.12394268945278784,2
+"Demand_Medium, Temp_Low",0.12210138673111226,2
+"Temp_Medium, Wind_High",0.12164106105069336,2
+"Hum_High, Weather_Mist",0.1203751654295414,2
+"Demand_High, Wind_High",0.11997238045917487,2
+"Demand_Medium, Hum_Low",0.1196271361988607,2
+"Season_Spring, Temp_Low, Weather_Clear",0.1191668105184418,3
+"Demand_High, Season_Fall",0.11784337418723748,2
+"Demand_Low, Hour_Night, Temp_Low",0.1177858334771851,3
+"Demand_Low, Temp_Medium",0.11732550779676622,2
+"Demand_High, Wind_Low",0.11588699004545716,2
+"Demand_Low, Season_Spring",0.1153691236549859,2
+"Hum_Medium, Temp_Medium",0.11421830945393867,2
+"Temp_High, Wind_Low",0.11393060590367685,2
+"Demand_Medium, Wind_High",0.11329765809310087,2
+"Season_Winter, Wind_Low",0.1129524138327867,2
+"Season_Fall, Wind_Low",0.11283733241268197,2
+"Hum_Low, Temp_High",0.11266471028252488,2
+"Demand_High, Hum_Medium",0.11226192531215835,2
+"Temp_Low, Wind_High",0.11185914034179181,2
+"Weather_Mist, Wind_Low",0.1117440589216871,2
+"Demand_High, Hour_Evening, Weather_Clear",0.1112837332412682,3
+"Hum_Low, Season_Spring",0.11099602969100639,2
+"Hour_Evening, Hum_Low",0.11053570401058749,2
+"Demand_Medium, Hum_Medium",0.1062776914667127,2
+"Demand_High, Season_Fall, Temp_High",0.10604752862650325,3
+"Temp_Medium, Weather_Mist",0.10541458081592726,2
+"Demand_Low, Weather_Clear, Wind_Low",0.10501179584556074,3
+"Season_Winter, Temp_Low",0.10478163300535129,2
+"Demand_Low, Hum_Medium",0.10472409229529893,2
+"Hum_Medium, Temp_Low",0.1046090108751942,2
+"Hum_Medium, Temp_High",0.10443638874503712,2
+"Demand_High, Wind_Medium",0.10386098164451349,2
+"Hum_Low, Temp_Medium",0.10386098164451349,2
+"Demand_Medium, Hum_High",0.10363081880430404,2
+"Hum_Low, Temp_Low, Weather_Clear",0.10259508602336152,3
+"Hour_Afternoon, Hum_Low, Weather_Clear",0.10207721963289026,3
+"Hour_Night, Wind_Medium",0.1017319753725761,2
+"Hour_Night, Hum_High, Wind_Low",0.10150181253236665,3
+"Demand_Low, Season_Spring, Temp_Low",0.10132919040220956,3
+"Hum_High, Temp_Low",0.10098394614189539,2
+"Demand_Low, Temp_Low, Weather_Clear",0.10035099833131941,3
+"Hour_Night, Hum_Medium, Weather_Clear",0.10012083549110996,3
+"Demand_High, Hour_Afternoon",0.0993152655503769,2
+"Demand_High, Season_Summer",0.09925772484032452,2
+"Demand_Medium, Hum_Low, Weather_Clear",0.09925772484032452,3
+"Hum_Medium, Weather_Clear, Wind_Low",0.09897002129006272,3
+"Hum_Medium, Wind_Medium",0.09891248058001036,2
+"Demand_Low, Hour_Night, Temp_Medium",0.09822199205938201,3
+"Temp_Medium, Wind_Medium",0.09810691063927729,2
+"Hum_Low, Temp_High, Weather_Clear",0.09804936992922493,3
+"Season_Spring, Wind_High",0.09724379998849186,2
+"Hour_Night, Season_Fall",0.09666839288796823,2
+"Temp_Low, Weather_Mist",0.0958052822371828,2
+"Hour_Evening, Hum_Low, Weather_Clear",0.09517233442660683,3
+"Temp_Medium, Weather_Clear, Wind_Low",0.0950572530065021,3
+"Demand_Medium, Hour_Night",0.09499971229644974,2
+"Hour_Night, Season_Summer",0.09488463087634501,2
+"Hour_Night, Temp_Medium, Weather_Clear",0.09488463087634501,3
+"Demand_Medium, Weather_Mist",0.09471200874618793,2
+"Hum_High, Season_Winter",0.09448184590597848,2
+"Demand_Low, Hum_High, Wind_Low",0.09425168306576903,3
+"Demand_Medium, Hour_Afternoon",0.09413660164566431,2
+"Hum_Low, Wind_Medium",0.09407906093561194,2
+"Temp_High, Wind_Medium",0.09396397951550722,2
+"Demand_Medium, Season_Spring",0.09333103170493123,2
+"Hum_High, Weather_Clear, Wind_Low",0.09333103170493123,3
+"Hour_Night, Weather_Mist",0.09275562460440762,2
+"Demand_High, Weather_Clear, Wind_High",0.0926405431843029,3
+"Hum_Medium, Season_Fall",0.09200759537372691,2
+"Hour_Afternoon, Wind_High",0.09177743253351746,2
+"Demand_Medium, Wind_Medium",0.0917198918234651,2
+"Hour_Morning, Wind_Low",0.09154726969330801,2
+"Hour_Night, Hum_High, Weather_Clear",0.09154726969330801,3
+"Hour_Night, Temp_Low, Weather_Clear",0.09137464756315093,3
+"Hour_Night, Season_Winter",0.09114448472294148,2
+"Hour_Morning, Hum_High",0.09108694401288912,2
+"Demand_Low, Hour_Night, Weather_Clear, Wind_Low",0.09068415904252258,4
+"Hum_Low, Season_Spring, Weather_Clear",0.09039645549226077,3
+"Demand_High, Season_Fall, Weather_Clear",0.09039645549226077,3
+"Season_Summer, Wind_High",0.09028137407215606,2
+"Season_Summer, Temp_Medium, Weather_Clear",0.08970596697163243,3
+"Demand_High, Temp_Medium, Weather_Clear",0.08959088555152771,3
+"Hum_Low, Temp_Medium, Weather_Clear",0.08936072271131826,3
+"Hum_Medium, Weather_Mist",0.08913055987110881,2
+"Hour_Night, Season_Spring",0.08901547845100409,2
+"Hum_Low, Season_Summer",0.08895793774095172,2
+"Hum_High, Season_Summer",0.08849761206053283,2
+"Demand_Medium, Hour_Morning",0.0883825306404281,2
+"Season_Summer, Wind_Low",0.0883825306404281,2
+"Temp_Low, Wind_Medium",0.08786466424995684,2
+"Demand_Low, Hour_Night, Hum_Medium",0.08769204211979977,3
+"Demand_High, Season_Winter",0.08723171643938087,2
+"Hum_High, Season_Fall",0.08711663501927613,2
+"Hum_High, Wind_Medium",0.08694401288911906,2
+"Hum_Medium, Wind_High",0.08688647217906668,2
+"Demand_Low, Wind_High",0.08631106507854307,2
+"Season_Spring, Wind_Low",0.08631106507854307,2
+"Temp_High, Wind_High",0.08608090223833362,2
+"Demand_Low, Weather_Mist",0.08590828010817654,2
+"Hum_Low, Season_Spring, Temp_Low",0.08585073939812417,3
+"Season_Fall, Temp_High, Wind_Low",0.08585073939812417,3
+"Hum_Low, Wind_Low",0.08533287300765291,2
+"Temp_High, Weather_Clear, Wind_Low",0.08452730306691984,3
+"Demand_Low, Wind_Medium",0.08435468093676277,2
+"Hour_Evening, Wind_High",0.08395189596639623,2
+"Temp_Low, Weather_Clear, Wind_Low",0.08360665170608206,3
+"Demand_High, Hum_Low, Temp_High",0.08360665170608206,3
+"Demand_Medium, Temp_High",0.08349157028597733,2
+"Hour_Night, Temp_High",0.08343402957592497,2
+"Demand_High, Season_Fall, Temp_High, Weather_Clear",0.08326140744576788,4
+"Hum_Medium, Season_Winter",0.08314632602566316,2
+"Demand_Medium, Season_Winter",0.08280108176534899,2
+"Season_Fall, Weather_Clear, Wind_Low",0.08268600034524426,3
+"Hour_Morning, Temp_Low",0.08257091892513954,2
+"Demand_High, Hour_Evening, Hum_Low",0.08234075608493009,3
+"Hour_Night, Wind_High",0.08234075608493009,2
+Weather_Rain,0.08165026756430174,1
+"Hour_Afternoon, Temp_High",0.08113240117383048,2
+"Hour_Night, Hum_High, Temp_Medium",0.0809597790436734,3
+"Demand_High, Weather_Mist",0.08084469762356868,2
+"Hum_High, Temp_Medium, Wind_Low",0.08026929052304506,3
+"Season_Fall, Wind_Medium",0.08003912768283561,2
+"Hum_Low, Season_Fall",0.07957880200241671,2
+"Demand_High, Weather_Clear, Wind_Low",0.07923355774210254,3
+"Hour_Evening, Temp_High",0.07906093561194545,2
+"Demand_Medium, Weather_Clear, Wind_Low",0.07894585419184073,3
+"Hum_Medium, Temp_High, Weather_Clear",0.0785430692214742,3
+"Hum_Low, Weather_Clear, Wind_Medium",0.0783704470913171,3
+"Demand_Low, Hour_Night, Hum_High, Wind_Low",0.07831290638126474,4
+"Demand_Low, Hum_High, Weather_Clear",0.07814028425110765,3
+"Demand_Medium, Season_Summer",0.07802520283100293,2
+"Demand_High, Hum_Medium, Weather_Clear",0.07773749928074113,3
+"Hum_High, Temp_High",0.0768743886299557,2
+"Hour_Morning, Hum_Medium",0.0768743886299557,2
+"Demand_Low, Hour_Night, Season_Spring",0.07681684791990333,3
+"Hum_Medium, Temp_Medium, Weather_Clear",0.07652914436964152,3
+"Demand_Medium, Temp_Low, Weather_Clear",0.07652914436964152,3
+"Temp_Medium, Weather_Clear, Wind_High",0.0764140629495368,3
+"Demand_Low, Season_Summer",0.0764140629495368,2
+"Demand_Low, Hum_Medium, Weather_Clear",0.07629898152943207,3
+"Hum_Medium, Season_Summer",0.07624144081937971,2
+"Hour_Morning, Temp_Medium",0.07612635939927499,2
+"Weather_Mist, Wind_Medium",0.07589619655906554,2
+"Hour_Night, Temp_Medium, Wind_Low",0.0756660337188561,3
+"Demand_High, Hour_Morning",0.07560849300880373,2
+"Demand_Low, Hour_Night, Temp_Low, Weather_Clear",0.075493411588699,4
+"Demand_High, Hum_Low, Wind_High",0.07537833016859428,3
+"Demand_Medium, Season_Fall",0.07537833016859428,2
+"Season_Summer, Wind_Medium",0.0750330859082801,2
+"Demand_High, Hour_Evening, Temp_High",0.07486046377812303,3
+"Hum_Low, Season_Summer, Weather_Clear",0.07468784164796594,3
+"Demand_High, Weather_Clear, Wind_Medium",0.07457276022786122,3
+"Hum_Low, Season_Fall, Temp_High",0.07451521951780885,3
+"Season_Winter, Temp_Medium, Weather_Clear",0.07440013809770413,3
+"Hour_Afternoon, Temp_Medium",0.07411243454744232,2
+"Hour_Night, Season_Spring, Temp_Low",0.07405489383738996,3
+"Weather_Mist, Wind_High",0.07382473099718051,2
+"Demand_Low, Hum_High, Temp_Medium",0.07376719028712814,3
+"Hum_Medium, Season_Fall, Temp_High",0.07359456815697106,3
+"Demand_Low, Season_Winter",0.07347948673686633,2
+"Season_Spring, Temp_Low, Wind_Low",0.07347948673686633,3
+"Demand_High, Season_Summer, Weather_Clear",0.07347948673686633,3
+"Demand_Low, Temp_Low, Wind_Low",0.07342194602681397,3
+"Hour_Evening, Temp_Medium",0.0730767017664998,2
+"Demand_Medium, Weather_Clear, Wind_High",0.07284653892629035,3
+"Demand_High, Hum_Low, Temp_High, Weather_Clear",0.0726163760860809,4
+"Demand_High, Hour_Afternoon, Weather_Clear",0.07238621324587145,3
+"Temp_High, Weather_Clear, Wind_Medium",0.072156050405662,3
+"Hour_Night, Season_Fall, Weather_Clear",0.07192588756545255,3
+"Demand_Medium, Temp_Medium, Weather_Clear",0.0718683468554002,3
+"Temp_Low, Weather_Clear, Wind_High",0.0718683468554002,3
+"Hum_Medium, Season_Spring",0.0718683468554002,2
+"Season_Winter, Weather_Mist",0.07181080614534784,2
+"Season_Winter, Weather_Clear, Wind_Low",0.07152310259508603,3
+"Season_Summer, Temp_High",0.0714080211749813,2
+"Demand_High, Hour_Evening, Hum_Low, Weather_Clear",0.07135048046492894,4
+"Demand_Medium, Season_Spring, Temp_Low",0.07123539904482422,3
+"Hum_Low, Season_Fall, Weather_Clear",0.07123539904482422,3
+"Hum_Low, Weather_Clear, Wind_Low",0.07089015478451004,3
+"Hum_Medium, Season_Fall, Weather_Clear",0.06991196271361988,3
+"Hour_Night, Hum_Low",0.06950917774325335,2
+"Hum_Low, Season_Spring, Temp_Low, Weather_Clear",0.06939409632314862,4
+"Season_Spring, Weather_Mist",0.06933655561309626,2
+"Season_Spring, Temp_Low, Wind_High",0.06893377064272974,3
+"Season_Winter, Temp_Low, Weather_Clear",0.06876114851257265,3
+"Demand_Medium, Hum_Medium, Weather_Clear",0.0685309856723632,3
+"Hum_Medium, Weather_Clear, Wind_Medium",0.06824328212210139,3
+"Demand_Low, Hour_Night, Hum_High, Weather_Clear",0.06818574141204903,4
+"Hour_Night, Season_Fall, Temp_High",0.06795557857183958,3
+"Demand_Medium, Hour_Night, Weather_Clear",0.06778295644168249,3
+"Hum_Medium, Temp_Low, Weather_Clear",0.06749525289142068,3
+"Demand_Low, Hour_Night, Wind_Medium",0.06749525289142068,3
+"Season_Fall, Temp_High, Wind_Medium",0.06732263076126359,3
+"Demand_Low, Hour_Night, Weather_Mist",0.06726509005121123,3
+"Hour_Night, Hum_Medium, Wind_Low",0.06697738650094942,3
+"Hum_Low, Temp_Low, Wind_High",0.06697738650094942,3
+"Hum_Low, Season_Fall, Temp_High, Weather_Clear",0.06674722366073997,4
+"Hum_High, Wind_High",0.06668968295068761,2
+"Demand_Low, Season_Spring, Weather_Clear",0.06668968295068761,3
+"Hum_High, Weather_Rain",0.06663214224063525,2
+"Demand_Low, Hour_Night, Season_Spring, Temp_Low",0.0665746015305829,4
+"Season_Spring, Weather_Clear, Wind_High",0.0665746015305829,3
+"Hour_Night, Temp_Low, Wind_Low",0.06645952011047816,3
+"Hour_Evening, Wind_Medium",0.0664019794004258,2
+"Season_Winter, Wind_High",0.06622935727026871,2
+"Hum_Low, Season_Winter",0.06588411300995455,2
+"Hour_Night, Weather_Clear, Wind_Medium",0.06588411300995455,3
+"Season_Summer, Weather_Mist",0.06582657229990219,2
+"Season_Fall, Wind_High",0.06582657229990219,2
+"Demand_Low, Temp_Medium, Weather_Clear",0.06571149087979745,3
+"Demand_High, Hum_Low, Weather_Clear, Wind_High",0.06559640945969274,4
+"Demand_Low, Season_Fall",0.065481328039588,2
+"Hour_Morning, Weather_Mist",0.06525116519937856,2
+"Demand_High, Hour_Afternoon, Hum_Low",0.06479083951895967,3
+"Demand_Low, Hour_Night, Hum_Medium, Weather_Clear",0.06479083951895967,4
+"Temp_High, Weather_Clear, Wind_High",0.06467575809885494,3
+"Season_Winter, Wind_Medium",0.06433051383854077,2
+"Hour_Night, Temp_High, Weather_Clear",0.06381264744806951,3
+"Hour_Afternoon, Weather_Clear, Wind_High",0.06375510673801715,3
+"Demand_Low, Hour_Night, Season_Summer",0.06358248460786006,3
+"Season_Fall, Temp_High, Weather_Clear, Wind_Low",0.06335232176765061,4
+"Hour_Night, Season_Summer, Weather_Clear",0.0632372403475459,3
+"Demand_Low, Hum_High, Temp_Low",0.06317969963749352,3
+"Hour_Night, Hum_High, Weather_Clear, Wind_Low",0.06294953679728407,4
+"Hum_Low, Season_Spring, Wind_High",0.06271937395707464,3
+"Hour_Evening, Temp_High, Weather_Clear",0.0626042925369699,3
+"Hum_High, Weather_Mist, Wind_Low",0.06220150756660337,3
+"Hour_Afternoon, Wind_Low",0.06197134472639392,2
+"Hour_Night, Season_Summer, Temp_Medium",0.06191380401634156,3
+"Hour_Afternoon, Hum_Low, Wind_High",0.06156855975602739,3
+"Demand_Medium, Season_Spring, Weather_Clear",0.06151101904597503,3
+"Hour_Morning, Wind_High",0.06151101904597503,2
+"Hum_High, Season_Winter, Wind_Low",0.061395937625870305,3
+"Demand_Low, Hour_Night, Season_Winter",0.06128085620576558,3
+"Hum_High, Temp_Medium, Weather_Clear",0.06128085620576558,3
+"Hum_High, Season_Spring",0.061223315495713214,2
+"Demand_Medium, Season_Fall, Temp_High",0.061108234075608496,3
+"Demand_Low, Season_Spring, Temp_Low, Weather_Clear",0.060878071235399046,4
+"Demand_High, Hum_High",0.0606479083951896,2
+"Hum_High, Season_Fall, Temp_High",0.06059036768513724,3
+"Season_Spring, Wind_Medium",0.06053282697508487,2
+"Demand_High, Hour_Evening, Temp_High, Weather_Clear",0.06047528626503251,4
+"Demand_Low, Hour_Night, Hum_High, Temp_Medium",0.06041774555498015,4
+"Hour_Afternoon, Temp_High, Weather_Clear",0.06041774555498015,3
+"Demand_Medium, Temp_High, Weather_Clear",0.06030266413487542,3
+"Temp_High, Weather_Mist",0.06024512342482306,2
+"Hour_Evening, Hum_Medium",0.06013004200471834,2
+"Hour_Afternoon, Weather_Mist",0.060014960584613614,2
+"Hum_High, Season_Summer, Temp_Medium",0.060014960584613614,3
+"Season_Summer, Weather_Clear, Wind_Low",0.05984233845445653,3
+"Demand_Low, Hour_Night, Temp_Medium, Weather_Clear",0.059727257034351805,4
+"Demand_High, Hum_Low, Temp_Medium",0.059439553484089996,3
+"Hum_High, Temp_Medium, Weather_Mist",0.05938201277403763,3
+"Hour_Evening, Wind_Low",0.05932447206398527,2
+"Demand_Medium, Hum_Low, Temp_Low",0.05932447206398527,3
+"Demand_Medium, Hum_Low, Wind_High",0.05920939064388055,3
+"Demand_Low, Hour_Night, Wind_High",0.05915184993382818,3
+"Hour_Night, Season_Winter, Weather_Clear",0.059036768513723456,3
+"Demand_Low, Hum_Low",0.0589792278036711,2
+"Season_Fall, Weather_Clear, Wind_Medium",0.058576442833304564,3
+"Demand_Low, Temp_Medium, Wind_Low",0.05846136141319984,3
+"Hum_High, Temp_Low, Wind_Low",0.05846136141319984,3
+"Hour_Night, Hum_Low, Weather_Clear",0.05840382070314748,3
+"Season_Summer, Weather_Clear, Wind_High",0.058288739283042755,3
+"Hour_Evening, Weather_Clear, Wind_High",0.05817365786293803,3
+"Demand_High, Hour_Evening, Wind_High",0.05800103573278094,3
+"Hum_Medium, Season_Spring, Temp_Low",0.05765579147246677,3
+"Hour_Evening, Temp_Low",0.05754071005236205,2
+"Demand_High, Season_Winter, Weather_Clear",0.05742562863225732,3
+"Demand_Low, Hour_Night, Season_Fall",0.0573105472121526,3
+"Demand_High, Hum_Medium, Temp_High",0.05702284366189079,3
+"Demand_Medium, Weather_Clear, Wind_Medium",0.056907762241786064,3
+"Season_Winter, Temp_Medium, Wind_Low",0.05673514011162898,3
+"Demand_High, Hum_Low, Season_Fall",0.056620058691524255,3
+"Demand_Medium, Hour_Afternoon, Weather_Clear",0.05633235514126244,3
+"Hour_Morning, Wind_Medium",0.05598711088094827,2
+"Demand_Low, Hum_Medium, Temp_Low",0.055929570170895906,3
+"Hour_Night, Season_Spring, Weather_Clear",0.05587202946084355,3
+"Season_Summer, Temp_Medium, Wind_Low",0.05587202946084355,3
+"Hour_Afternoon, Wind_Medium",0.05581448875079118,2
+"Demand_High, Temp_High, Wind_High",0.05575694804073882,3
+"Temp_Medium, Weather_Clear, Wind_Medium",0.055699407330686464,3
+"Demand_Low, Hour_Night, Temp_Low, Wind_Low",0.0556418666206341,4
+"Hum_Medium, Season_Fall, Temp_High, Weather_Clear",0.05558432591058174,4
+"Season_Fall, Temp_High, Wind_High",0.05552678520052937,3
+"Hour_Night, Season_Fall, Wind_Low",0.055469244490477014,3
+"Hour_Morning, Hum_Medium, Weather_Clear",0.05535416307037229,3
+"Hum_Medium, Weather_Clear, Wind_High",0.05535416307037229,3
+"Demand_High, Hour_Evening, Temp_Medium",0.05483629667990103,3
+"Demand_High, Hour_Afternoon, Hum_Low, Weather_Clear",0.05483629667990103,4
+"Season_Summer, Temp_High, Weather_Clear",0.05466367454974395,3
+"Hum_Low, Temp_Medium, Wind_High",0.05466367454974395,3
+"Hour_Morning, Weather_Clear, Wind_Low",0.054491052419586856,3
+"Season_Fall, Weather_Mist",0.054491052419586856,2
+"Season_Spring, Temp_Low, Weather_Mist",0.0544335117095345,3
+"Demand_Medium, Hour_Afternoon, Hum_Low",0.05431843028942977,3
+"Hour_Afternoon, Temp_Low",0.05431843028942977,2
+"Hum_Low, Temp_Low, Weather_Clear, Wind_High",0.05414580815927268,4
+"Demand_Low, Hum_High, Weather_Clear, Wind_Low",0.05414580815927268,4
+"Demand_Medium, Hour_Morning, Weather_Clear",0.05408826744922032,3
+"Hour_Afternoon, Season_Fall",0.05408826744922032,2
+"Demand_High, Hum_Low, Season_Fall, Temp_High",0.054030726739167964,4
+"Hour_Morning, Season_Fall",0.054030726739167964,2
+"Hour_Evening, Season_Fall",0.05391564531906324,2
+"Hum_Medium, Season_Winter, Weather_Clear",0.053800563898958514,3
+"Hum_Low, Season_Winter, Weather_Clear",0.05368548247885379,3
+"Demand_High, Temp_High, Wind_Medium",0.053512860348696706,3
+"Hour_Afternoon, Hum_Medium",0.053512860348696706,2
+"Hum_Medium, Season_Summer, Weather_Clear",0.053282697508487256,3
+"Hour_Night, Hum_High, Weather_Mist",0.053110075378330165,3
+"Demand_Low, Hum_Medium, Wind_Low",0.053052534668277807,3
+"Hour_Evening, Season_Summer",0.05293745324817308,2
+"Hour_Morning, Season_Summer",0.05293745324817308,2
+"Hour_Afternoon, Season_Summer",0.05293745324817308,2
+"Hour_Night, Hum_Medium, Weather_Clear, Wind_Low",0.05293745324817308,4
+"Temp_Low, Weather_Clear, Wind_Medium",0.05270729040796363,3
+"Demand_High, Temp_High, Wind_Low",0.05270729040796363,3
+"Hour_Night, Hum_Medium, Temp_Low",0.05259220898785891,3
+"Demand_High, Season_Winter, Temp_Medium",0.05241958685770182,3
+"Hum_Low, Season_Spring, Weather_Clear, Wind_High",0.05241958685770182,4
+"Demand_Medium, Hum_High, Wind_Low",0.05241958685770182,3
+"Hum_High, Season_Winter, Temp_Medium",0.05241958685770182,3
+"Season_Fall, Temp_High, Weather_Clear, Wind_Medium",0.052189424017492374,4
+"Demand_High, Hum_Low, Temp_Medium, Weather_Clear",0.052131883307440015,4
+"Demand_Medium, Hour_Evening",0.05201680188733529,2
+"Hum_Low, Weather_Mist",0.05195926117728293,2
+"Demand_High, Hour_Afternoon, Temp_High",0.05195926117728293,3
+"Hour_Afternoon, Hum_Low, Weather_Clear, Wind_High",0.051901720467230565,4
+"Hour_Evening, Season_Spring",0.051901720467230565,2
+"Hour_Night, Season_Fall, Temp_High, Weather_Clear",0.051901720467230565,4
+"Hour_Night, Temp_Medium, Weather_Clear, Wind_Low",0.051901720467230565,4
+"Demand_Medium, Season_Fall, Weather_Clear",0.051844179757178206,3
+"Hour_Afternoon, Season_Spring",0.05172909833707348,2
+"Hour_Night, Weather_Clear, Wind_High",0.05172909833707348,3
+"Hour_Night, Season_Winter, Wind_Low",0.05172909833707348,3
+"Hour_Evening, Hum_Low, Wind_High",0.05155647620691639,3
+"Demand_Medium, Hum_Low, Season_Spring",0.05155647620691639,3
+"Season_Spring, Temp_Medium",0.05149893549686403,2
+"Hour_Morning, Season_Spring",0.051441394786811666,2
+"Demand_Low, Hour_Night, Temp_Medium, Wind_Low",0.0510961505264975,4
+"Hour_Morning, Temp_Low, Weather_Clear",0.05103860981644513,3
+"Hour_Evening, Season_Winter",0.05092352839634041,2
+"Demand_High, Hum_Low, Season_Summer",0.05092352839634041,3
+"Season_Winter, Temp_Low, Wind_Low",0.05086598768628805,3
+"Hour_Afternoon, Season_Fall, Temp_High",0.05086598768628805,3
+"Hour_Afternoon, Season_Winter",0.05080844697623569,2
+"Demand_Low, Hum_High, Weather_Mist",0.050750906266183324,3
+"Demand_High, Hum_Low, Season_Fall, Weather_Clear",0.0506358248460786,4
+"Hour_Morning, Season_Winter",0.0506358248460786,2
+"Hour_Morning, Temp_High",0.05034812129581679,2
+"Demand_High, Season_Summer, Temp_Medium",0.05017549916565971,3
+"Hour_Afternoon, Hum_Low, Temp_High",0.05006041774555498,3
