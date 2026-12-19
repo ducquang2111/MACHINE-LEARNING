@@ -88,8 +88,19 @@ MACHINE-LEARNING/
 | [notebooks/](notebooks/README.md) | 5 notebook thực nghiệm chính |
 | [results/](results/README.md) | Bảng kết quả và nơi xuất hình |
 | [results/apriori/](results/apriori/README.md) | 5 CSV luật kết hợp và frequent itemsets |
-| [reports/](reports/README.md) | 3 PDF và 1 Word của đồ án |
+| [reports/](reports/README.md) | Báo cáo tiểu luận cập nhật: 1 PDF (58 trang) và 1 Word |
 | [archive/](archive/README.md) | Bản nộp cũ, dữ liệu đi kèm và ZIP đã lưu |
+
+## Báo cáo tiểu luận cập nhật
+
+**Đề tài:** Phân tích dữ liệu và khám phá để hiểu về dữ liệu – học phần Máy học, Trường Đại học Sài Gòn, tháng 5/2025; giảng viên hướng dẫn TS. Vũ Ngọc Thanh Sang.
+
+- [3123580037 ML.pdf](reports/3123580037%20ML.pdf) — bản trình bày PDF, 58 trang.
+- [3123580037 ML.docx](reports/3123580037%20ML.docx) — bản Word chỉnh sửa của báo cáo.
+
+Báo cáo gồm 7 chương, tập trung vào tổng quan Bike Sharing Dataset, EDA, tiền xử lý, Linear Regression, cải thiện mô hình bằng feature engineering, ứng dụng và kết luận. Các notebook Decision Tree, K-Means, Apriori và kết quả CSV vẫn được lưu riêng trong repository; không đồng nhất chúng với phạm vi báo cáo hồi quy này.
+
+Xem [danh mục và nội dung báo cáo](reports/README.md).
 
 ## Cài đặt và sử dụng
 
