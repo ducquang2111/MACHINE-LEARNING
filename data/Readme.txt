@@ -1,7 +1,7 @@
 ==========================================
 Bike Sharing Dataset
 
-- [Notebook chính](3123580037_PRJ_MH.ipynb)
+- [Notebook chính](../notebooks/3123580037_PRJ_MH.ipynb)
 - [Dữ liệu theo giờ](hour.csv) và [dữ liệu theo ngày](day.csv)
 - [Nguồn dữ liệu: UCI Bike Sharing Dataset](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset)
 ==========================================

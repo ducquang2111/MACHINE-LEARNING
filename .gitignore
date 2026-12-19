@@ -1,2 +1,7 @@
-/3123580037-prj-mh.docx
-/3123580037-prj-mh.pdf
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
